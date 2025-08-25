@@ -44,4 +44,4 @@ The result is returned in the `CalcDialogCallback` in method `onValueEntered(int
 Many settings are available for the dialog through `CalcDialog.getSettings()`, see [Calculator settings](https://github.com/inbalboa/calcdialoglib/wiki/Calculator-settings).
 
 ## Screenshot
-<img src="https://github.com/inbalboa/calcdialoglib/blob/main/screenshots/demo2.gif?raw=true" alt="Demo" width="400px"/>
+<img src="https://github.com/inbalboa/calcdialoglib/blob/main/screenshots/demo.png?raw=true" alt="Demo" width="400px"/>
