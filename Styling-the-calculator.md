@@ -32,8 +32,6 @@ Parent style name is always the same as the attribute name, but starts with a ca
 - `calcDialogMaxWidth`: Maximum width for the dialog. Default is *400dp*
 - `calcDialogMaxHeight`: Maximum height for the dialog. Default is *400dp*
 - `calcHeaderColor`: Background color for the header.
-- `calcHeaderElevation`: Elevation of the header. Default is `2dp`.
-- `calcHeaderElevationColor`: Used for API < 21 for the header elevation color.
 - `calcButtonTextClear`: Text for the *Clear* dialog button.
 - `calcButtonTextCancel`: Text for the *Cancel* dialog button.
 - `calcButtonTextOk`: Text for the *OK* dialog button.
